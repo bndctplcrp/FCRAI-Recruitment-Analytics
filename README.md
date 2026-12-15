@@ -60,19 +60,19 @@ The final dashboard consists of three interactive pages designed to provide diff
 
 Provides a high-level summary of recruitment activities and overall recruitment performance.
 
-![Recruitment Overview](04_Power_BI_Dashboard/Dashboard_Screenshots/Recruitment_Overview.png)
+![Recruitment Overview](04_Power_BI_Dashboard/Dashboard_Screenshots/RRecruitment Overview.jpeg)
 
 ### 2. Recruitment Pipeline
 
 Examines applicant progression across recruitment stages, including screening, interviews, and final recruitment outcomes.
 
-![Recruitment Pipeline](04_Power_BI_Dashboard/Dashboard_Screenshots/Recruitment_Pipeline.png)
+![Recruitment Pipeline](04_Power_BI_Dashboard/Dashboard_Screenshots/Recruitment Funnel Analysis.jpeg)
 
 ### 3. Recruiter & Branch Performance
 
 Evaluates recruitment performance across recruiters and branches to identify differences in recruitment outcomes and potential areas requiring operational support.
 
-![Recruiter and Branch Performance](04_Power_BI_Dashboard/Dashboard_Screenshots/Recruiter_Branch_Performance.png)
+![Recruiter and Branch Performance](04_Power_BI_Dashboard/Dashboard_Screenshots/Recruiter and Branch Performance.jpeg)
 
 ### Interactive Dashboard Features
 
