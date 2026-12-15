@@ -1,0 +1,15 @@
+{
+  "name": "FastCash FCRAI Blue & Gold",
+  "dataColors": [
+    "#06339F",
+    "#FFB321",
+    "#1768E8",
+    "#6FA2F6",
+    "#64748B",
+    "#B3CCFF",
+    "#A4A8B1"
+  ],
+  "background": "#F0F5FE",
+  "foreground": "#0A285C",
+  "tableAccent": "#FFB321"
+}
