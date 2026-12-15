@@ -16,11 +16,13 @@ The project analyzes applicant data to evaluate recruitment performance, monitor
 
 Using Microsoft Excel, Power Query, and Power BI, the project transforms raw recruitment records into structured datasets and interactive visualizations that support data-driven recruitment decisions.
 
-**Project Lead:** Benedict Policarpio  
-**Role:** Data Analyst  
-**Project Type:** Recruitment Analytics & Business Intelligence  
-**Tools:** Microsoft Excel, Power Query, Microsoft Power BI  
-**Status:** Completed
+| Project Information | Details |
+|---|---|
+| **Project Lead** | Benedict Policarpio |
+| **Role** | Data Analyst |
+| **Project Type** | Recruitment Analytics & Business Intelligence |
+| **Tools** | Microsoft Excel, Power Query, Microsoft Power BI |
+| **Status** | Completed |
 
 ## Project Objectives
 
@@ -60,19 +62,19 @@ The final dashboard consists of three interactive pages designed to provide diff
 
 Provides a high-level summary of recruitment activities and overall recruitment performance.
 
-![Recruitment Overview](04_Power_BI_Dashboard/Dashboard_Screenshots/RRecruitment Overview.jpeg)
+![Recruitment Overview](04_Power_BI_Dashboard/Dashboard_Screenshots/Recruitment_Overview.jpeg)
 
 ### 2. Recruitment Pipeline
 
 Examines applicant progression across recruitment stages, including screening, interviews, and final recruitment outcomes.
 
-![Recruitment Pipeline](04_Power_BI_Dashboard/Dashboard_Screenshots/Recruitment Funnel Analysis.jpeg)
+![Recruitment Pipeline](04_Power_BI_Dashboard/Dashboard_Screenshots/Recruitment_Pipeline.jpeg)
 
 ### 3. Recruiter & Branch Performance
 
 Evaluates recruitment performance across recruiters and branches to identify differences in recruitment outcomes and potential areas requiring operational support.
 
-![Recruiter and Branch Performance](04_Power_BI_Dashboard/Dashboard_Screenshots/Recruiter and Branch Performance.jpeg)
+![Recruiter and Branch Performance](04_Power_BI_Dashboard/Dashboard_Screenshots/Recruiter_Branch_Performance.jpeg)
 
 ### Interactive Dashboard Features
 
@@ -118,9 +120,9 @@ FCRAI-Recruitment-Analytics/
 ├── 04_Power_BI_Dashboard/
 │   ├── FCRAI_Dashboard.pbix
 │   └── Dashboard_Screenshots/
-│       ├── Recruitment_Overview.png
-│       ├── Recruitment_Pipeline.png
-│       └── Recruiter_Branch_Performance.png
+│       ├── Recruitment_Overview.jpeg
+│       ├── Recruitment_Pipeline.jpeg
+│       └── Recruiter_Branch_Performance.jpeg
 │
 ├── 05_Documentation/
 │   ├── KPI_Reference.pdf
